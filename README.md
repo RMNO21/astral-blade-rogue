@@ -1,6 +1,17 @@
 # Astral Blade - Webcam Gesture Arcade Game 🎮⚡
 
+<p align="center">
+  <img src="assets/hero_banner.jpg" alt="Astral Blade Rogue Hero Banner" width="85%" />
+</p>
+
 یک بازی وب‌کم فوق‌العاده روان، ریسپانسیو و جذاب در سبک آرکید/بقا (Endless Survival) که با هوش مصنوعی و بینایی ماشین (MediaPipe Hands) کنترل می‌شود.
+
+## معماری و مکانیک بازی ⚔️
+
+<p align="center">
+  <img src="assets/mechanics_diagram.svg" alt="Astral Blade Gesture and Combat Pipeline" width="95%" />
+</p>
+
 
 ## ویژگی‌ها ✨
 - **کنترل با دست و وب‌کم**: تشخیص دست و فیلتر لرزش با فیلتر One-Euro برای حرکت کاملاً نرم.
