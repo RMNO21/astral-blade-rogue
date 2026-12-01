@@ -8,9 +8,13 @@
 
 ## معماری و مکانیک بازی ⚔️
 
-<p align="center">
-  <img src="assets/mechanics_diagram.svg" alt="Astral Blade Gesture and Combat Pipeline" width="95%" />
-</p>
+```mermaid
+flowchart LR
+    A[MediaPipe Hands<br/>21 Landmarks + Dual-Hand Lock] --> B[One-Euro Filter<br/>Adaptive Low-Pass Smoothing]
+    B --> C{Gesture State}
+    C -->|Open Palm| D[Free Movement<br/>1s Reset Cooldown]
+    C -->|Fist / Pinch| E[Freeze + Charge Shockwave<br/>Deflect & Destroy Enemies]
+```
 
 
 ## ویژگی‌ها ✨
